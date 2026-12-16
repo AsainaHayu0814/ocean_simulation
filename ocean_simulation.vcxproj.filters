@@ -1,0 +1,1078 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="sources">
+      <UniqueIdentifier>{d9507810-c7e4-4d0a-9b0a-39f6e62eab52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader">
+      <UniqueIdentifier>{de3bfe39-8ead-4410-8ede-39a57ff1e6e2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine">
+      <UniqueIdentifier>{ac6bad69-a185-4601-95d7-973703c54bde}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo">
+      <UniqueIdentifier>{0bd2b9c7-3a3a-4c0e-848e-85b52022409d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\core">
+      <UniqueIdentifier>{87358e85-af72-40f5-a10a-53eaada9a591}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\resource">
+      <UniqueIdentifier>{d4de6950-318b-4f87-bf03-22547492449b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\system">
+      <UniqueIdentifier>{a7572d46-ef54-4ff2-bbb0-da30aa4e381f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\math">
+      <UniqueIdentifier>{bfd18032-20b0-4d81-9691-387b9d632648}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\cascaded_shadowmaps">
+      <UniqueIdentifier>{7a960a2f-fab6-4200-8dd2-7c34269ea2eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\environment_map">
+      <UniqueIdentifier>{728c0262-3c99-43a6-ad9d-de8b7023d084}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\scenes">
+      <UniqueIdentifier>{244c8237-0610-44f5-9043-27107f64154c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\gltf_model">
+      <UniqueIdentifier>{11162a94-ee38-4b29-a8fb-af9559407869}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\ocean">
+      <UniqueIdentifier>{86107f29-d2c4-4e60-9d81-31f5b02e472d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\sky_box">
+      <UniqueIdentifier>{6d74845e-9a43-4fff-91e0-af82b3cf5006}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\system\camera">
+      <UniqueIdentifier>{9e909df1-6806-4f30-b942-d01175264023}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\system\imgui_system">
+      <UniqueIdentifier>{6402013d-9570-4cb4-866a-47a830f208d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\system\input">
+      <UniqueIdentifier>{27dc30db-79a6-4c7d-ab0d-35cd63d7e2f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\resource\buffer">
+      <UniqueIdentifier>{d4f0636a-7a51-4654-9393-f092f53dd087}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\gltf_model\model">
+      <UniqueIdentifier>{7085fd2a-ef59-48d3-9d6a-598ac6345b09}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\deferred_rendering">
+      <UniqueIdentifier>{cd7a69e4-d1b5-474c-b134-25413d1bca50}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\sky_box\sky_box_gbuffer">
+      <UniqueIdentifier>{5cff9749-4a60-48b0-82e4-d767f93c3d06}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\posteffects">
+      <UniqueIdentifier>{a35b38d9-1cc4-40a4-b981-e0055d5a60d1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\posteffects\bloom">
+      <UniqueIdentifier>{a26d69e3-57a8-4684-860f-76adb89f499a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\posteffects\tone_mapping">
+      <UniqueIdentifier>{fe4e46ff-40d9-44a4-bac4-78cfe47d0246}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\posteffects\screen_space_reflection">
+      <UniqueIdentifier>{3f0b1903-1c9b-4f42-9cab-ffe352267e6c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\posteffects\depth_of_field">
+      <UniqueIdentifier>{971d556c-1726-45b4-b450-87466b873ad1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\posteffects\ambient_occlusion">
+      <UniqueIdentifier>{4d82d909-173d-4dd3-9a8a-ba44eaaa7565}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\posteffects\ocean_caustics">
+      <UniqueIdentifier>{3e2ba53d-8cbd-4cb5-a154-15efbbc567fa}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\volumetric_cloudscapes">
+      <UniqueIdentifier>{4528c9ba-7a30-4a87-8a74-376c6f2ebad6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\posteffects\volumetric_cloudscapes">
+      <UniqueIdentifier>{e9b0bf42-e4a7-4ffe-a5fd-692a85f2574b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\ocean">
+      <UniqueIdentifier>{6469c92a-8727-4c37-a7ae-08320b17a229}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\system\gpu_timer">
+      <UniqueIdentifier>{cf77eaed-442f-4587-8c07-5d99b490d48a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\shape_renderer">
+      <UniqueIdentifier>{752dc84b-2a12-4cb8-a54a-55ed529cad26}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\environment_system">
+      <UniqueIdentifier>{b4c3f29a-8737-46b3-a240-b826dc581887}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\system\shape_renderer">
+      <UniqueIdentifier>{462d62c9-b9d4-4806-848a-fc978775dfb1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\compute_particle">
+      <UniqueIdentifier>{b8e973ce-d59f-42e1-9135-33b74c28b618}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\compute_particle_system">
+      <UniqueIdentifier>{2672770c-0d79-44cb-8ffb-2b32e70b3d02}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\ripple">
+      <UniqueIdentifier>{f0e121ec-ff3e-4424-8968-e363ff0b726c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\common">
+      <UniqueIdentifier>{ad62d2b3-954e-4005-bca4-842ddd665e57}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\posteffects\exponential_height_fog">
+      <UniqueIdentifier>{7413f9ad-9ab5-4658-9454-41206569949c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\posteffects\fxaa">
+      <UniqueIdentifier>{42f3909b-e108-4d8d-92fd-cd6beb164167}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\posteffect">
+      <UniqueIdentifier>{d95491ab-0ac1-43ec-872a-ffc014209b5b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\posteffect\bloom">
+      <UniqueIdentifier>{6d008528-f153-48f9-947c-d14245bb4f7f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\posteffect\depth_of_field">
+      <UniqueIdentifier>{d381f1ea-2e7d-4b8e-8577-a0d60daa3799}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\posteffect\screen_space_refraction">
+      <UniqueIdentifier>{f477ea0d-4779-4f56-a7b1-f2975b7b7275}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\posteffect\tone_mapping">
+      <UniqueIdentifier>{693cb8f8-198b-4e26-b89b-95f5f8a8e141}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\posteffect\ground_truth_ambient_occlusion.hlsl">
+      <UniqueIdentifier>{f3d18b65-9272-498b-aeca-8b3813b6ad40}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\posteffect\fullscreen_quad">
+      <UniqueIdentifier>{e296deaa-54fd-4f7a-b9fc-12a210ba58f3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\posteffect\fxaa">
+      <UniqueIdentifier>{8bf6c9f6-5757-4817-9ac4-1e2e01689c3a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\depth_composite">
+      <UniqueIdentifier>{ae19f108-b8da-4e5b-92c8-d99b069ba681}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\shadow">
+      <UniqueIdentifier>{5bf048c6-ff8f-4a05-bf98-145fb4e8d773}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\posteffects\temporal_accumulator">
+      <UniqueIdentifier>{40794cad-7d21-425b-a487-fa7a013ed29d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\posteffect\exponential_height_fog">
+      <UniqueIdentifier>{75794f9a-5eb7-46f6-8358-faba9dadc02d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\ocean\render">
+      <UniqueIdentifier>{8a695279-6deb-438b-8272-5a280e4b1ee4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\ocean\clipmap">
+      <UniqueIdentifier>{bc1780c1-f11f-46b7-8c48-2231ef8f157d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\ocean\query">
+      <UniqueIdentifier>{286e0c8c-b953-4631-b4cc-4b9f35528c7f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\ocean\ripple">
+      <UniqueIdentifier>{234db5ca-6fe4-4184-9824-59bf454bfede}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\ocean\wave">
+      <UniqueIdentifier>{637b6bee-d3da-4da5-94f5-594956d65b38}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\ocean\simulation">
+      <UniqueIdentifier>{4c2e3765-f5c5-4e5f-bd6e-223cc73e19b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\ocean\rendering">
+      <UniqueIdentifier>{d27aae6d-7fbb-4593-869a-2b602824b52f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\shader\ocean\query">
+      <UniqueIdentifier>{5d8c273b-7ce0-4283-98b1-7be455d29a45}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\component">
+      <UniqueIdentifier>{281b0854-6905-41d5-88ec-e7c6a83fe042}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\object">
+      <UniqueIdentifier>{49aa0555-caef-4ddc-8c2d-1277d21de61d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\component\cameracomponent">
+      <UniqueIdentifier>{a3f6ffee-4e08-4177-8d0d-b1162e478823}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\editor">
+      <UniqueIdentifier>{54405427-fd8b-45af-813b-b0c9e5dfc8da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\scene">
+      <UniqueIdentifier>{c348e3c1-ab04-4c33-bbc0-51249da3f195}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\scenes\ocean_scene">
+      <UniqueIdentifier>{15c287d8-7521-4075-8f12-380e174a8812}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\renderer">
+      <UniqueIdentifier>{14235247-9170-4d52-be31-ba297369c034}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\renderer\skinned_model_renderer">
+      <UniqueIdentifier>{b57e84a3-0d3d-430f-97b5-6381ae06747c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\renderer\static_model_renderer">
+      <UniqueIdentifier>{72e009e9-8b09-4ce8-903c-5708811d6e92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\model">
+      <UniqueIdentifier>{bd17032d-69d3-42b5-aa84-2cd9c801a884}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\component">
+      <UniqueIdentifier>{ab36c418-4c6c-41cc-80f2-562c862909e0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\component\boat_component">
+      <UniqueIdentifier>{e37d44dc-217a-4203-b941-6bdf15849065}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\component\box_water_query_component">
+      <UniqueIdentifier>{8e50d26f-01da-4581-8125-56ddb55a30e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\renderer">
+      <UniqueIdentifier>{6ab04db1-cac7-44fe-af3c-bfbe21d16825}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\demo\renderer\boat_renderer">
+      <UniqueIdentifier>{c7d654d0-b22f-4d2d-beb8-fd415fe0056a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\model\static_batch">
+      <UniqueIdentifier>{73c00951-a01e-40e8-b114-cdbe546ee327}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\model\skinned_batch">
+      <UniqueIdentifier>{938d475f-9eef-4e07-b78a-257a60b303c7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="sources\engine\system\utility">
+      <UniqueIdentifier>{674fccb7-9123-41b3-8b0b-bda8c5a9d8c5}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="sources\demo\posteffects\bloom\bloom.cpp">
+      <Filter>sources\demo\posteffects\bloom</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\system\camera\camera.cpp">
+      <Filter>sources\engine\system\camera</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\system\camera\camera_controller.cpp">
+      <Filter>sources\engine\system\camera</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\cascaded_shadowmaps\cascaded_shadowmaps.cpp">
+      <Filter>sources\demo\cascaded_shadowmaps</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\resource\buffer\color_buffer.cpp">
+      <Filter>sources\engine\resource\buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\resource\buffer\depth_buffer.cpp">
+      <Filter>sources\engine\resource\buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\environment_map\environment_map.cpp">
+      <Filter>sources\demo\environment_map</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\resource\buffer\framebuffer.cpp">
+      <Filter>sources\engine\resource\buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\core\framework.cpp">
+      <Filter>sources\engine\core</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\core\graphics.cpp">
+      <Filter>sources\engine\core</Filter>
+    </ClCompile>
+    <ClCompile Include="external\imgui\imgui.cpp">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClCompile>
+    <ClCompile Include="external\imgui\imgui_draw.cpp">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClCompile>
+    <ClCompile Include="external\imgui\imgui_impl_dx11.cpp">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClCompile>
+    <ClCompile Include="external\imgui\imgui_impl_win32.cpp">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClCompile>
+    <ClCompile Include="external\imgui\imgui_ja_gryph_ranges.cpp">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\editor\imgui_renderer\imgui_renderer.cpp">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClCompile>
+    <ClCompile Include="external\imgui\imgui_tables.cpp">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClCompile>
+    <ClCompile Include="external\imgui\imgui_widgets.cpp">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\system\input\input.cpp">
+      <Filter>sources\engine\system\input</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\system\input\keyboard.cpp">
+      <Filter>sources\engine\system\input</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\system\input\mouse.cpp">
+      <Filter>sources\engine\system\input</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\core\render_state.cpp">
+      <Filter>sources\engine\core</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\resource\shader.cpp">
+      <Filter>sources\engine\resource</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\resource\shader_manager.cpp">
+      <Filter>sources\engine\resource</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\core\swap_chain.cpp">
+      <Filter>sources\engine\core</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\resource\texture.cpp">
+      <Filter>sources\engine\resource</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\math\transform.cpp">
+      <Filter>sources\engine\math</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\main.cpp">
+      <Filter>sources</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\resource\buffer\geometry_buffer.cpp">
+      <Filter>sources\engine\resource\buffer</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\posteffects\tone_mapping\tone_mapping.cpp">
+      <Filter>sources\demo\posteffects\tone_mapping</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\posteffects\depth_of_field\depth_of_field.cpp">
+      <Filter>sources\demo\posteffects\depth_of_field</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\posteffects\posteffect_manager.cpp">
+      <Filter>sources\demo\posteffects</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\posteffects\ambient_occlusion\ground_truth_ambient_occlusion.cpp">
+      <Filter>sources\demo\posteffects\ambient_occlusion</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\posteffects\ocean_caustics\ocean_caustics.cpp">
+      <Filter>sources\demo\posteffects\ocean_caustics</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\posteffects\volumetric_cloudscapes\volumetric_cloudscapes.cpp">
+      <Filter>sources\demo\posteffects\volumetric_cloudscapes</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\system\gpu_timer\gpu_timer.cpp">
+      <Filter>sources\engine\system\gpu_timer</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\environment_system\environment_system.cpp">
+      <Filter>sources\demo\environment_system</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\system\shape_renderer\shape_renderer.cpp">
+      <Filter>sources\engine\system\shape_renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\compute_particle_system\compute_particle_system.cpp">
+      <Filter>sources\demo\compute_particle_system</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\posteffects\fxaa\fxaa.cpp">
+      <Filter>sources\demo\posteffects\fxaa</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\resource\resource_manager.cpp">
+      <Filter>sources\engine\resource</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\posteffects\temporal_accumulator\temporal_accumulator.cpp">
+      <Filter>sources\demo\posteffects\temporal_accumulator</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\ocean\ocean_system.cpp">
+      <Filter>sources\demo\ocean</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\ocean\wave\fast_fourier_transform.cpp">
+      <Filter>sources\demo\ocean\wave</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\ocean\clipmap\ocean_clipmap.cpp">
+      <Filter>sources\demo\ocean\clipmap</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\ocean\render\ocean_geometry_buffer.cpp">
+      <Filter>sources\demo\ocean\render</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\ocean\render\ocean_renderer.cpp">
+      <Filter>sources\demo\ocean\render</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\ocean\ripple\ripple_system.cpp">
+      <Filter>sources\demo\ocean\ripple</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\ocean\query\water_query_handle.cpp">
+      <Filter>sources\demo\ocean\query</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\ocean\query\water_query_system.cpp">
+      <Filter>sources\demo\ocean\query</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\ocean\wave\wave_cascade.cpp">
+      <Filter>sources\demo\ocean\wave</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\ocean\wave\wave_generator.cpp">
+      <Filter>sources\demo\ocean\wave</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\ocean\wave\wave_settings.cpp">
+      <Filter>sources\demo\ocean\wave</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\ocean\wave\wave_settings_gui.cpp">
+      <Filter>sources\demo\ocean\wave</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\component\camera_component\camera_component.cpp">
+      <Filter>sources\engine\component\cameracomponent</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\component\camera_component\camera_mode_component.cpp">
+      <Filter>sources\engine\component\cameracomponent</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\component\camera_component\free_camera_component.cpp">
+      <Filter>sources\engine\component\cameracomponent</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\object\game_object.cpp">
+      <Filter>sources\engine\object</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\object\game_object_manager.cpp">
+      <Filter>sources\engine\object</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\editor\inspector_panel.cpp">
+      <Filter>sources\engine\editor</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\scene\scene.cpp">
+      <Filter>sources\engine\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\scene\scene_manager.cpp">
+      <Filter>sources\engine\scene</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\scenes\ocean_scene\ocean_scene.cpp">
+      <Filter>sources\demo\scenes\ocean_scene</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\scenes\ocean_scene\ocean_scene_objects.cpp">
+      <Filter>sources\demo\scenes\ocean_scene</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\scenes\ocean_scene\ocean_scene_renderer.cpp">
+      <Filter>sources\demo\scenes\ocean_scene</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\editor\scene_editor.cpp">
+      <Filter>sources\engine\editor</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\editor\scene_hierarchy.cpp">
+      <Filter>sources\engine\editor</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\renderer\skinned_model_renderer\skinned_model_renderer.cpp">
+      <Filter>sources\engine\renderer\skinned_model_renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\renderer\static_model_renderer\static_model_renderer.cpp">
+      <Filter>sources\engine\renderer\static_model_renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\renderer\irenderable.cpp">
+      <Filter>sources\engine\renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\posteffects\exponential_height_fog\exponential_height_fog.cpp">
+      <Filter>sources\demo\posteffects\exponential_height_fog</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\component\boat_component\boat_component.cpp">
+      <Filter>sources\demo\component\boat_component</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\component\box_water_query_component\box_water_query_component.cpp">
+      <Filter>sources\demo\component\box_water_query_component</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\renderer\boat_renderer\boat_renderer.cpp">
+      <Filter>sources\demo\renderer\boat_renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\model\gltf_common.cpp">
+      <Filter>sources\engine\model</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\model\skinned_batch\skinned_batch_model.cpp">
+      <Filter>sources\engine\model\skinned_batch</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\model\skinned_batch\skinned_batch_resource.cpp">
+      <Filter>sources\engine\model\skinned_batch</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\model\static_batch\static_batch_model.cpp">
+      <Filter>sources\engine\model\static_batch</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\model\static_batch\static_batch_resource.cpp">
+      <Filter>sources\engine\model\static_batch</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\model\tinygltf_impl.cpp">
+      <Filter>sources\engine\model</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\engine\renderer\fullscreen_quad.cpp">
+      <Filter>sources\engine\renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="sources\demo\posteffects\screen_space_reflection\ocean_screen_space_reflection.cpp">
+      <Filter>sources\demo\posteffects\screen_space_reflection</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="sources\demo\posteffects\bloom\bloom.h">
+      <Filter>sources\demo\posteffects\bloom</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\system\camera\camera.h">
+      <Filter>sources\engine\system\camera</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\system\camera\camera_controller.h">
+      <Filter>sources\engine\system\camera</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\cascaded_shadowmaps\cascaded_shadowmaps.h">
+      <Filter>sources\demo\cascaded_shadowmaps</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\resource\buffer\color_buffer.h">
+      <Filter>sources\engine\resource\buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\resource\buffer\constants_buffer.h">
+      <Filter>sources\engine\resource\buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\resource\buffer\depth_buffer.h">
+      <Filter>sources\engine\resource\buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\environment_map\environment_map.h">
+      <Filter>sources\demo\environment_map</Filter>
+    </ClInclude>
+    <ClInclude Include="external\imgui\imconfig.h">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClInclude>
+    <ClInclude Include="external\imgui\imgui.h">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClInclude>
+    <ClInclude Include="external\imgui\imgui_impl_dx11.h">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClInclude>
+    <ClInclude Include="external\imgui\imgui_impl_win32.h">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClInclude>
+    <ClInclude Include="external\imgui\imgui_internal.h">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\editor\imgui_renderer\imgui_renderer.h">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClInclude>
+    <ClInclude Include="external\imgui\imstb_rectpack.h">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClInclude>
+    <ClInclude Include="external\imgui\imstb_textedit.h">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClInclude>
+    <ClInclude Include="external\imgui\imstb_truetype.h">
+      <Filter>sources\engine\system\imgui_system</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\resource\buffer\framebuffer.h">
+      <Filter>sources\engine\resource\buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\system\input\input.h">
+      <Filter>sources\engine\system\input</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\system\input\keyboard.h">
+      <Filter>sources\engine\system\input</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\system\input\mouse.h">
+      <Filter>sources\engine\system\input</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\core\high_resolution_timer.h">
+      <Filter>sources\engine\core</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\core\framework.h">
+      <Filter>sources\engine\core</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\core\graphics.h">
+      <Filter>sources\engine\core</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\core\render_state.h">
+      <Filter>sources\engine\core</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\resource\shader.h">
+      <Filter>sources\engine\resource</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\resource\texture.h">
+      <Filter>sources\engine\resource</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\core\swap_chain.h">
+      <Filter>sources\engine\core</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\math\transform.h">
+      <Filter>sources\engine\math</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\resource\shader_manager.h">
+      <Filter>sources\engine\resource</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\resource\buffer\geometry_buffer.h">
+      <Filter>sources\engine\resource\buffer</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\posteffects\tone_mapping\tone_mapping.h">
+      <Filter>sources\demo\posteffects\tone_mapping</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\posteffects\depth_of_field\depth_of_field.h">
+      <Filter>sources\demo\posteffects\depth_of_field</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\posteffects\posteffect_manager.h">
+      <Filter>sources\demo\posteffects</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\posteffects\posteffect.h">
+      <Filter>sources\demo\posteffects</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\posteffects\ambient_occlusion\ground_truth_ambient_occlusion.h">
+      <Filter>sources\demo\posteffects\ambient_occlusion</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\posteffects\ocean_caustics\ocean_caustics.h">
+      <Filter>sources\demo\posteffects\ocean_caustics</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\posteffects\volumetric_cloudscapes\volumetric_cloudscapes.h">
+      <Filter>sources\demo\posteffects\volumetric_cloudscapes</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\system\gpu_timer\gpu_timer.h">
+      <Filter>sources\engine\system\gpu_timer</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\environment_system\environment_system.h">
+      <Filter>sources\demo\environment_system</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\system\shape_renderer\shape_renderer.h">
+      <Filter>sources\engine\system\shape_renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\compute_particle_system\compute_particle_system.h">
+      <Filter>sources\demo\compute_particle_system</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\posteffects\exponential_height_fog\exponential_height_fog.h">
+      <Filter>sources\demo\posteffects\exponential_height_fog</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\posteffects\fxaa\fxaa.h">
+      <Filter>sources\demo\posteffects\fxaa</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\resource\resource_manager.h">
+      <Filter>sources\engine\resource</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\posteffects\temporal_accumulator\temporal_accumulator.h">
+      <Filter>sources\demo\posteffects\temporal_accumulator</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\ocean\ocean_system.h">
+      <Filter>sources\demo\ocean</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\ocean\wave\fast_fourier_transform.h">
+      <Filter>sources\demo\ocean\wave</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\ocean\clipmap\ocean_clipmap.h">
+      <Filter>sources\demo\ocean\clipmap</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\ocean\render\ocean_geometry_buffer.h">
+      <Filter>sources\demo\ocean\render</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\ocean\render\ocean_renderer.h">
+      <Filter>sources\demo\ocean\render</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\ocean\ripple\ripple_system.h">
+      <Filter>sources\demo\ocean\ripple</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\ocean\query\water_query_system.h">
+      <Filter>sources\demo\ocean\query</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\ocean\query\water_query_handle.h">
+      <Filter>sources\demo\ocean\query</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\ocean\wave\wave_cascade.h">
+      <Filter>sources\demo\ocean\wave</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\ocean\wave\wave_generator.h">
+      <Filter>sources\demo\ocean\wave</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\ocean\wave\wave_settings.h">
+      <Filter>sources\demo\ocean\wave</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\ocean\wave\wave_settings_gui.h">
+      <Filter>sources\demo\ocean\wave</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\component\camera_component\camera_component.h">
+      <Filter>sources\engine\component\cameracomponent</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\component\camera_component\camera_mode_component.h">
+      <Filter>sources\engine\component\cameracomponent</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\component\camera_component\free_camera_component.h">
+      <Filter>sources\engine\component\cameracomponent</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\editor\editor_gui.h">
+      <Filter>sources\engine\editor</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\component\component.h">
+      <Filter>sources\engine\component</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\object\game_object.h">
+      <Filter>sources\engine\object</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\object\game_object_manager.h">
+      <Filter>sources\engine\object</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\editor\ieditor_inspectable.h">
+      <Filter>sources\engine\editor</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\editor\inspector_panel.h">
+      <Filter>sources\engine\editor</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\scene\scene.h">
+      <Filter>sources\engine\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\scene\scene_manager.h">
+      <Filter>sources\engine\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\scenes\ocean_scene\ocean_scene.h">
+      <Filter>sources\demo\scenes\ocean_scene</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\scenes\ocean_scene\ocean_scene_objects.h">
+      <Filter>sources\demo\scenes\ocean_scene</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\scenes\ocean_scene\ocean_scene_renderer.h">
+      <Filter>sources\demo\scenes\ocean_scene</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\renderer\render_list.h">
+      <Filter>sources\engine\renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\scene\scene_constants.h">
+      <Filter>sources\engine\scene</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\editor\scene_editor.h">
+      <Filter>sources\engine\editor</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\editor\scene_hierarchy.h">
+      <Filter>sources\engine\editor</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\renderer\render_context.h">
+      <Filter>sources\engine\renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\renderer\skinned_model_renderer\skinned_model_renderer.h">
+      <Filter>sources\engine\renderer\skinned_model_renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\renderer\static_model_renderer\static_model_renderer.h">
+      <Filter>sources\engine\renderer\static_model_renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\renderer\irenderable.h">
+      <Filter>sources\engine\renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\component\boat_component\boat_component.h">
+      <Filter>sources\demo\component\boat_component</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\component\box_water_query_component\box_water_query_component.h">
+      <Filter>sources\demo\component\box_water_query_component</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\renderer\boat_renderer\boat_renderer.h">
+      <Filter>sources\demo\renderer\boat_renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\model\gltf_common.h">
+      <Filter>sources\engine\model</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\model\skinned_batch\skinned_batch_model.h">
+      <Filter>sources\engine\model\skinned_batch</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\model\skinned_batch\skinned_batch_resource.h">
+      <Filter>sources\engine\model\skinned_batch</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\model\static_batch\static_batch_model.h">
+      <Filter>sources\engine\model\static_batch</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\model\static_batch\static_batch_resource.h">
+      <Filter>sources\engine\model\static_batch</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\renderer\fullscreen_quad.h">
+      <Filter>sources\engine\renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\demo\posteffects\screen_space_reflection\ocean_screen_space_reflection.h">
+      <Filter>sources\demo\posteffects\screen_space_reflection</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\system\utility\d3d11_helper.h">
+      <Filter>sources\engine\system\utility</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\system\utility\imgui_helper.h">
+      <Filter>sources\engine\system\utility</Filter>
+    </ClInclude>
+    <ClInclude Include="sources\engine\system\utility\misc.h">
+      <Filter>sources\engine\system\utility</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="sources\shader\bloom.hlsli">
+      <Filter>sources\shader\posteffect\bloom</Filter>
+    </None>
+    <None Include="sources\shader\cascaded_shadow.hlsli">
+      <Filter>sources\shader\shadow</Filter>
+    </None>
+    <None Include="sources\shader\fullscreen_quad.hlsli">
+      <Filter>sources\shader\posteffect\fullscreen_quad</Filter>
+    </None>
+    <None Include="sources\shader\gltf_model_skinned_batch.hlsli">
+      <Filter>sources\shader\gltf_model</Filter>
+    </None>
+    <None Include="sources\shader\gltf_model_static_batch.hlsli">
+      <Filter>sources\shader\gltf_model</Filter>
+    </None>
+    <None Include="sources\shader\gltf_model_common.hlsli">
+      <Filter>sources\shader\gltf_model</Filter>
+    </None>
+    <None Include="sources\shader\image_based_lighting.hlsli">
+      <Filter>sources\shader\gltf_model\model</Filter>
+    </None>
+    <None Include="sources\shader\bidirectional_reflectance_distribution_function.hlsli">
+      <Filter>sources\shader\gltf_model\model</Filter>
+    </None>
+    <None Include="sources\shader\sky_box.hlsli">
+      <Filter>sources\shader\sky_box</Filter>
+    </None>
+    <None Include="sources\shader\utility.hlsli">
+      <Filter>sources\shader</Filter>
+    </None>
+    <None Include="sources\shader\gbuffer.hlsli">
+      <Filter>sources\shader\deferred_rendering</Filter>
+    </None>
+    <None Include="sources\shader\tone_mapping_functions.hlsli">
+      <Filter>sources\shader\posteffect\tone_mapping</Filter>
+    </None>
+    <None Include="sources\shader\shadow_functions.hlsli">
+      <Filter>sources\shader\shadow</Filter>
+    </None>
+    <None Include="sources\shader\perlin_worley_noise.hlsli">
+      <Filter>sources\shader\volumetric_cloudscapes</Filter>
+    </None>
+    <None Include="sources\shader\gbuffer_functions.hlsli">
+      <Filter>sources\shader\deferred_rendering</Filter>
+    </None>
+    <None Include="sources\shader\atmosphere_common.hlsli">
+      <Filter>sources\shader\volumetric_cloudscapes</Filter>
+    </None>
+    <None Include="sources\shader\foliage_wind.hlsli">
+      <Filter>sources\shader\gltf_model\model</Filter>
+    </None>
+    <None Include="sources\shader\shape_renderer.hlsli">
+      <Filter>sources\shader\shape_renderer</Filter>
+    </None>
+    <None Include="sources\shader\compute_particle_common.hlsli">
+      <Filter>sources\shader\compute_particle</Filter>
+    </None>
+    <None Include="sources\shader\shadow_common.hlsli">
+      <Filter>sources\shader\common</Filter>
+    </None>
+    <None Include="sources\shader\scene_common.hlsli">
+      <Filter>sources\shader\common</Filter>
+    </None>
+    <None Include="sources\shader\ripple_common.hlsli">
+      <Filter>sources\shader\common</Filter>
+    </None>
+    <None Include="sources\shader\primitive_common.hlsli">
+      <Filter>sources\shader\common</Filter>
+    </None>
+    <None Include="sources\shader\volumetric_cloud_common.hlsli">
+      <Filter>sources\shader\common</Filter>
+    </None>
+    <None Include="sources\shader\ssr_upsample.hlsli">
+      <Filter>sources\shader\posteffect\screen_space_refraction</Filter>
+    </None>
+    <None Include="sources\shader\environment_common.hlsli">
+      <Filter>sources\shader\common</Filter>
+    </None>
+    <None Include="sources\shader\material.hlsli">
+      <Filter>sources\shader\gltf_model</Filter>
+    </None>
+    <None Include="sources\shader\temporal_common.hlsli">
+      <Filter>sources\shader\common</Filter>
+    </None>
+    <None Include="sources\shader\ocean_common.hlsli">
+      <Filter>sources\shader\common</Filter>
+    </None>
+    <None Include="sources\shader\spectrum_functions.hlsli">
+      <Filter>sources\shader\ocean\simulation</Filter>
+    </None>
+    <None Include="sources\shader\ocean.hlsli">
+      <Filter>sources\shader\ocean</Filter>
+    </None>
+    <None Include="sources\shader\ocean_functions.hlsli">
+      <Filter>sources\shader\ocean</Filter>
+    </None>
+    <None Include="sources\shader\ocean_gbuffer.hlsli">
+      <Filter>sources\shader\ocean</Filter>
+    </None>
+    <None Include=".clang-format" />
+    <None Include=".gitattributes" />
+    <None Include=".gitignore" />
+    <None Include="imgui.ini" />
+    <None Include="README.md" />
+    <None Include="THIRD_PARTY_NOTICES.md" />
+    <None Include="sources\shader\gaussian_blur.hlsli">
+      <Filter>sources\shader\posteffect\bloom</Filter>
+    </None>
+    <None Include="sources\shader\ocean_caustics_functions.hlsli">
+      <Filter>sources\shader\ocean\rendering</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="sources\shader\bloom_final_ps.hlsl">
+      <Filter>sources\shader\posteffect\bloom</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\cascaded_shadow_gs.hlsl">
+      <Filter>sources\shader\shadow</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\cascaded_shadow_skinned_batch_vs.hlsl">
+      <Filter>sources\shader\shadow</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\cascaded_shadow_static_batch_vs.hlsl">
+      <Filter>sources\shader\shadow</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\fullscreen_quad_ps.hlsl">
+      <Filter>sources\shader\posteffect\fullscreen_quad</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\fullscreen_quad_vs.hlsl">
+      <Filter>sources\shader\posteffect\fullscreen_quad</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\gaussian_blur_downsampling_ps.hlsl">
+      <Filter>sources\shader\posteffect\bloom</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\gaussian_blur_horizontal_ps.hlsl">
+      <Filter>sources\shader\posteffect\bloom</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\gaussian_blur_upsampling_ps.hlsl">
+      <Filter>sources\shader\posteffect\bloom</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\gaussian_blur_vertical_ps.hlsl">
+      <Filter>sources\shader\posteffect\bloom</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\glow_extraction_ps.hlsl">
+      <Filter>sources\shader\posteffect\bloom</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\gltf_model_ps.hlsl">
+      <Filter>sources\shader\gltf_model\model</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\gltf_model_skinned_batch_vs.hlsl">
+      <Filter>sources\shader\gltf_model\model</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\gltf_model_static_batch_vs.hlsl">
+      <Filter>sources\shader\gltf_model\model</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\sky_box_ps.hlsl">
+      <Filter>sources\shader\sky_box</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\sky_box_vs.hlsl">
+      <Filter>sources\shader\sky_box</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\deferred_geometry_ps.hlsl">
+      <Filter>sources\shader\deferred_rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\deferred_lighting_ps.hlsl">
+      <Filter>sources\shader\deferred_rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\sky_box_gbuffer_ps.hlsl">
+      <Filter>sources\shader\sky_box\sky_box_gbuffer</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\tone_mapping_ps.hlsl">
+      <Filter>sources\shader\posteffect\tone_mapping</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\depth_of_field_ps.hlsl">
+      <Filter>sources\shader\posteffect\depth_of_field</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ground_truth_ambient_occlusion_ps.hlsl">
+      <Filter>sources\shader\posteffect\ground_truth_ambient_occlusion.hlsl</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ground_truth_ambient_occlusion_blur_x_ps.hlsl">
+      <Filter>sources\shader\posteffect\ground_truth_ambient_occlusion.hlsl</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ground_truth_ambient_occlusion_blur_y_ps.hlsl">
+      <Filter>sources\shader\posteffect\ground_truth_ambient_occlusion.hlsl</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\cascaded_shadow_ps.hlsl">
+      <Filter>sources\shader\shadow</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\low_freq_perlin_worley_cs.hlsl">
+      <Filter>sources\shader\volumetric_cloudscapes</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\high_freq_worley_cs.hlsl">
+      <Filter>sources\shader\volumetric_cloudscapes</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\volumetric_cloudscapes_ps.hlsl">
+      <Filter>sources\shader\volumetric_cloudscapes</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\volumetric_cloudspaces_taa_ps.hlsl">
+      <Filter>sources\shader\volumetric_cloudscapes</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\volumetric_cloudspaces_composite_ps.hlsl">
+      <Filter>sources\shader\volumetric_cloudscapes</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\shape_renderer_ps.hlsl">
+      <Filter>sources\shader\shape_renderer</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\shape_renderer_vs.hlsl">
+      <Filter>sources\shader\shape_renderer</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_render_vs.hlsl">
+      <Filter>sources\shader\compute_particle</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_emit_cs.hlsl">
+      <Filter>sources\shader\compute_particle</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_init_cs.hlsl">
+      <Filter>sources\shader\compute_particle</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_render_gs.hlsl">
+      <Filter>sources\shader\compute_particle</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_render_ps.hlsl">
+      <Filter>sources\shader\compute_particle</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_update_cs.hlsl">
+      <Filter>sources\shader\compute_particle</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_begin_frame_cs.hlsl">
+      <Filter>sources\shader\compute_particle</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_end_frame_cs.hlsl">
+      <Filter>sources\shader\compute_particle</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ripple_spawn_cs.hlsl">
+      <Filter>sources\shader\ripple</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ripple_update_cs.hlsl">
+      <Filter>sources\shader\ripple</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ripple_derivative_cs.hlsl">
+      <Filter>sources\shader\ripple</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_screen_space_reflection_ps.hlsl">
+      <Filter>sources\shader\posteffect\screen_space_refraction</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\fxaa_ps.hlsl">
+      <Filter>sources\shader\posteffect\fxaa</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\depth_composite_ps.hlsl">
+      <Filter>sources\shader\depth_composite</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\exponential_height_fog_ps.hlsl">
+      <Filter>sources\shader\posteffect\exponential_height_fog</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\conjugated_spectrum_cs.hlsl">
+      <Filter>sources\shader\ocean\simulation</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\initial_spectrum_cs.hlsl">
+      <Filter>sources\shader\ocean\simulation</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\time_dependent_spectrum_cs.hlsl">
+      <Filter>sources\shader\ocean\simulation</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_screen_space_reflection_taa_ps.hlsl">
+      <Filter>sources\shader\posteffect\screen_space_refraction</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_vs.hlsl">
+      <Filter>sources\shader\ocean\rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_ps.hlsl">
+      <Filter>sources\shader\ocean\rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_instance_vs.hlsl">
+      <Filter>sources\shader\ocean\rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_lighting_ps.hlsl">
+      <Filter>sources\shader\ocean\rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_geometry_ps.hlsl">
+      <Filter>sources\shader\ocean\rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\water_query_cs.hlsl">
+      <Filter>sources\shader\ocean\query</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_caustics_ps.hlsl">
+      <Filter>sources\shader\ocean\rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\fft_horizontal_cs.hlsl">
+      <Filter>sources\shader\ocean\simulation</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\fft_vertical_cs.hlsl">
+      <Filter>sources\shader\ocean\simulation</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\precompute_twiddle_factor_cs.hlsl">
+      <Filter>sources\shader\ocean\simulation</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\texture_merger_cs.hlsl">
+      <Filter>sources\shader\ocean\simulation</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_wire_ps.hlsl">
+      <Filter>sources\shader\ocean\rendering</Filter>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ripple_scroll_cs.hlsl">
+      <Filter>sources\shader\ripple</Filter>
+    </FxCompile>
+  </ItemGroup>
+</Project>

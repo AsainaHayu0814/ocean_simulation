@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37906.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ocean_simulation", "ocean_simulation.vcxproj", "{8A96085E-20F6-4AB1-A31C-CA42522C9E39}"
+	ProjectSection(ProjectDependencies) = postProject
+		{371B9FA9-4C90-4AC6-A123-ACED756D6C77} = {371B9FA9-4C90-4AC6-A123-ACED756D6C77}
+		{B90F209D-0432-45F3-BC52-84A1BF4FDD31} = {B90F209D-0432-45F3-BC52-84A1BF4FDD31}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DirectXTK_Desktop_2022", "external\DirectXTK-main\DirectXTK_Desktop_2022.vcxproj", "{B90F209D-0432-45F3-BC52-84A1BF4FDD31}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DirectXTex", "external\DirectXTex-main\DirectXTex\DirectXTex_Desktop_2022.vcxproj", "{371B9FA9-4C90-4AC6-A123-ACED756D6C77}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8A96085E-20F6-4AB1-A31C-CA42522C9E39}.Debug|x64.ActiveCfg = Debug|x64
+		{8A96085E-20F6-4AB1-A31C-CA42522C9E39}.Debug|x64.Build.0 = Debug|x64
+		{8A96085E-20F6-4AB1-A31C-CA42522C9E39}.Release|x64.ActiveCfg = Release|x64
+		{8A96085E-20F6-4AB1-A31C-CA42522C9E39}.Release|x64.Build.0 = Release|x64
+		{B90F209D-0432-45F3-BC52-84A1BF4FDD31}.Debug|x64.ActiveCfg = Debug|x64
+		{B90F209D-0432-45F3-BC52-84A1BF4FDD31}.Debug|x64.Build.0 = Debug|x64
+		{B90F209D-0432-45F3-BC52-84A1BF4FDD31}.Release|x64.ActiveCfg = Release|x64
+		{B90F209D-0432-45F3-BC52-84A1BF4FDD31}.Release|x64.Build.0 = Release|x64
+		{371B9FA9-4C90-4AC6-A123-ACED756D6C77}.Debug|x64.ActiveCfg = Debug|x64
+		{371B9FA9-4C90-4AC6-A123-ACED756D6C77}.Debug|x64.Build.0 = Debug|x64
+		{371B9FA9-4C90-4AC6-A123-ACED756D6C77}.Release|x64.ActiveCfg = Release|x64
+		{371B9FA9-4C90-4AC6-A123-ACED756D6C77}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F94C2A00-93CD-4406-9478-BEE3D15690DA}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,643 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="sources\demo\posteffects\screen_space_reflection\ocean_screen_space_reflection.cpp" />
+    <ClCompile Include="sources\demo\scenes\ocean_scene\ocean_scene_objects.cpp" />
+    <ClCompile Include="sources\demo\component\boat_component\boat_component.cpp" />
+    <ClCompile Include="sources\engine\component\camera_component\camera_mode_component.cpp" />
+    <ClCompile Include="sources\engine\component\camera_component\free_camera_component.cpp" />
+    <ClCompile Include="sources\engine\editor\scene_editor.cpp" />
+    <ClCompile Include="sources\engine\object\game_object_manager.cpp" />
+    <ClCompile Include="sources\demo\scenes\ocean_scene\ocean_scene_renderer.cpp" />
+    <ClCompile Include="sources\demo\renderer\boat_renderer\boat_renderer.cpp" />
+    <ClCompile Include="sources\demo\scenes\ocean_scene\ocean_scene.cpp" />
+    <ClCompile Include="sources\demo\component\box_water_query_component\box_water_query_component.cpp" />
+    <ClCompile Include="sources\engine\component\camera_component\camera_component.cpp" />
+    <ClCompile Include="sources\engine\renderer\skinned_model_renderer\skinned_model_renderer.cpp" />
+    <ClCompile Include="sources\engine\object\game_object.cpp" />
+    <ClCompile Include="sources\engine\model\skinned_batch\skinned_batch_model.cpp" />
+    <ClCompile Include="sources\engine\model\skinned_batch\skinned_batch_resource.cpp" />
+    <ClCompile Include="sources\engine\model\gltf_common.cpp" />
+    <ClCompile Include="sources\engine\model\tinygltf_impl.cpp">
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">NDEBUG;USE_IMGUI;%(PreprocessorDefinitions);%(PreprocessorDefinitions);TINYGLTF_NO_STB_IMAGE;TINYGLTF_NO_STB_IMAGE_WRITE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <PreprocessorDefinitions Condition="'$(Configuration)|$(Platform)'=='Release|x64'">NDEBUG;USE_IMGUI;;%(PreprocessorDefinitions);%(PreprocessorDefinitions);TINYGLTF_NO_STB_IMAGE;TINYGLTF_NO_STB_IMAGE_WRITE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <ClCompile Include="sources\demo\posteffects\exponential_height_fog\exponential_height_fog.cpp" />
+    <ClCompile Include="sources\demo\ocean\clipmap\ocean_clipmap.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="sources\demo\ocean\query\water_query_system.cpp" />
+    <ClCompile Include="sources\demo\ocean\render\ocean_renderer.cpp" />
+    <ClCompile Include="sources\demo\ocean\ocean_system.cpp" />
+    <ClCompile Include="sources\demo\compute_particle_system\compute_particle_system.cpp" />
+    <ClCompile Include="sources\demo\environment_system\environment_system.cpp" />
+    <ClCompile Include="sources\demo\ocean\render\ocean_geometry_buffer.cpp" />
+    <ClCompile Include="sources\demo\ocean\query\water_query_handle.cpp" />
+    <ClCompile Include="sources\demo\posteffects\ambient_occlusion\ground_truth_ambient_occlusion.cpp" />
+    <ClCompile Include="sources\demo\posteffects\fxaa\fxaa.cpp" />
+    <ClCompile Include="sources\demo\posteffects\ocean_caustics\ocean_caustics.cpp" />
+    <ClCompile Include="sources\demo\posteffects\depth_of_field\depth_of_field.cpp" />
+    <ClCompile Include="sources\demo\posteffects\posteffect_manager.cpp" />
+    <ClCompile Include="sources\demo\posteffects\temporal_accumulator\temporal_accumulator.cpp" />
+    <ClCompile Include="sources\demo\posteffects\volumetric_cloudscapes\volumetric_cloudscapes.cpp" />
+    <ClCompile Include="sources\demo\ocean\ripple\ripple_system.cpp" />
+    <ClCompile Include="sources\engine\editor\scene_hierarchy.cpp" />
+    <ClCompile Include="sources\engine\editor\inspector_panel.cpp" />
+    <ClCompile Include="sources\engine\renderer\irenderable.cpp" />
+    <ClCompile Include="sources\engine\resource\buffer\geometry_buffer.cpp" />
+    <ClCompile Include="external\imgui\imgui_ja_gryph_ranges.cpp" />
+    <ClCompile Include="external\imgui\imgui_tables.cpp" />
+    <ClCompile Include="sources\demo\ocean\wave\fast_fourier_transform.cpp" />
+    <ClCompile Include="sources\engine\model\static_batch\static_batch_model.cpp" />
+    <ClCompile Include="sources\engine\model\static_batch\static_batch_resource.cpp" />
+    <ClCompile Include="sources\demo\cascaded_shadowmaps\cascaded_shadowmaps.cpp" />
+    <ClCompile Include="sources\demo\ocean\wave\wave_cascade.cpp" />
+    <ClCompile Include="sources\demo\ocean\wave\wave_generator.cpp" />
+    <ClCompile Include="sources\engine\scene\scene_manager.cpp" />
+    <ClCompile Include="sources\engine\scene\scene.cpp" />
+    <ClCompile Include="sources\engine\resource\resource_manager.cpp" />
+    <ClCompile Include="sources\engine\resource\shader_manager.cpp" />
+    <ClCompile Include="sources\engine\renderer\static_model_renderer\static_model_renderer.cpp" />
+    <ClCompile Include="sources\engine\system\camera\camera.cpp" />
+    <ClCompile Include="sources\engine\system\camera\camera_controller.cpp" />
+    <ClCompile Include="sources\engine\system\shape_renderer\shape_renderer.cpp" />
+    <ClCompile Include="sources\engine\system\gpu_timer\gpu_timer.cpp" />
+    <ClCompile Include="sources\engine\system\input\keyboard.cpp" />
+    <ClCompile Include="sources\engine\system\input\input.cpp" />
+    <ClCompile Include="sources\demo\posteffects\bloom\bloom.cpp" />
+    <ClCompile Include="external\imgui\imgui.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="external\imgui\imgui_draw.cpp" />
+    <ClCompile Include="external\imgui\imgui_impl_dx11.cpp" />
+    <ClCompile Include="external\imgui\imgui_impl_win32.cpp" />
+    <ClCompile Include="external\imgui\imgui_widgets.cpp" />
+    <ClCompile Include="sources\engine\core\framework.cpp" />
+    <ClCompile Include="sources\engine\resource\buffer\color_buffer.cpp" />
+    <ClCompile Include="sources\engine\resource\buffer\depth_buffer.cpp" />
+    <ClCompile Include="sources\engine\renderer\fullscreen_quad.cpp" />
+    <ClCompile Include="sources\engine\resource\buffer\framebuffer.cpp" />
+    <ClCompile Include="sources\engine\core\swap_chain.cpp" />
+    <ClCompile Include="sources\engine\core\graphics.cpp" />
+    <ClCompile Include="sources\main.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="sources\demo\environment_map\environment_map.cpp" />
+    <ClCompile Include="sources\engine\editor\imgui_renderer\imgui_renderer.cpp" />
+    <ClCompile Include="sources\engine\core\render_state.cpp" />
+    <ClCompile Include="sources\engine\resource\shader.cpp" />
+    <ClCompile Include="sources\engine\resource\texture.cpp" />
+    <ClCompile Include="sources\engine\math\transform.cpp" />
+    <ClCompile Include="sources\engine\system\input\mouse.cpp" />
+    <ClCompile Include="sources\demo\ocean\wave\wave_settings.cpp" />
+    <ClCompile Include="sources\demo\posteffects\tone_mapping\tone_mapping.cpp" />
+    <ClCompile Include="sources\demo\ocean\wave\wave_settings_gui.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="sources\demo\posteffects\screen_space_reflection\ocean_screen_space_reflection.h" />
+    <ClInclude Include="sources\demo\component\boat_component\boat_component.h" />
+    <ClInclude Include="sources\engine\component\camera_component\camera_mode_component.h" />
+    <ClInclude Include="sources\engine\component\camera_component\free_camera_component.h" />
+    <ClInclude Include="sources\engine\editor\scene_editor.h" />
+    <ClInclude Include="sources\engine\editor\editor_gui.h" />
+    <ClInclude Include="sources\demo\scenes\ocean_scene\ocean_scene_objects.h" />
+    <ClInclude Include="sources\engine\scene\scene_constants.h" />
+    <ClInclude Include="sources\engine\object\game_object_manager.h" />
+    <ClInclude Include="sources\demo\scenes\ocean_scene\ocean_scene_renderer.h" />
+    <ClInclude Include="sources\engine\renderer\render_list.h" />
+    <ClInclude Include="sources\demo\renderer\boat_renderer\boat_renderer.h" />
+    <ClInclude Include="sources\demo\scenes\ocean_scene\ocean_scene.h" />
+    <ClInclude Include="sources\demo\component\box_water_query_component\box_water_query_component.h" />
+    <ClInclude Include="sources\engine\component\camera_component\camera_component.h" />
+    <ClInclude Include="sources\engine\renderer\skinned_model_renderer\skinned_model_renderer.h" />
+    <ClInclude Include="sources\engine\component\component.h" />
+    <ClInclude Include="sources\engine\object\game_object.h" />
+    <ClInclude Include="sources\engine\model\skinned_batch\skinned_batch_model.h" />
+    <ClInclude Include="sources\engine\model\skinned_batch\skinned_batch_resource.h" />
+    <ClInclude Include="sources\demo\ocean\clipmap\ocean_clipmap.h" />
+    <ClInclude Include="sources\demo\ocean\query\water_query_system.h" />
+    <ClInclude Include="sources\demo\ocean\render\ocean_renderer.h" />
+    <ClInclude Include="sources\demo\ocean\ocean_system.h" />
+    <ClInclude Include="sources\demo\compute_particle_system\compute_particle_system.h" />
+    <ClInclude Include="sources\demo\environment_system\environment_system.h" />
+    <ClInclude Include="sources\demo\ocean\render\ocean_geometry_buffer.h" />
+    <ClInclude Include="sources\demo\ocean\query\water_query_handle.h" />
+    <ClInclude Include="sources\demo\posteffects\ambient_occlusion\ground_truth_ambient_occlusion.h" />
+    <ClInclude Include="sources\demo\posteffects\exponential_height_fog\exponential_height_fog.h" />
+    <ClInclude Include="sources\demo\posteffects\fxaa\fxaa.h" />
+    <ClInclude Include="sources\demo\posteffects\ocean_caustics\ocean_caustics.h" />
+    <ClInclude Include="sources\demo\posteffects\depth_of_field\depth_of_field.h" />
+    <ClInclude Include="sources\demo\posteffects\posteffect.h" />
+    <ClInclude Include="sources\demo\posteffects\posteffect_manager.h" />
+    <ClInclude Include="sources\demo\posteffects\temporal_accumulator\temporal_accumulator.h" />
+    <ClInclude Include="sources\demo\posteffects\volumetric_cloudscapes\volumetric_cloudscapes.h" />
+    <ClInclude Include="sources\demo\ocean\ripple\ripple_system.h" />
+    <ClInclude Include="sources\engine\renderer\render_context.h" />
+    <ClInclude Include="sources\engine\editor\ieditor_inspectable.h" />
+    <ClInclude Include="sources\engine\editor\scene_hierarchy.h" />
+    <ClInclude Include="sources\engine\editor\inspector_panel.h" />
+    <ClInclude Include="sources\engine\renderer\irenderable.h" />
+    <ClInclude Include="sources\engine\resource\buffer\geometry_buffer.h" />
+    <ClInclude Include="external\imgui\imgui.h" />
+    <ClInclude Include="external\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="external\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="external\imgui\imgui_internal.h" />
+    <ClInclude Include="external\imgui\imstb_rectpack.h" />
+    <ClInclude Include="external\imgui\imstb_textedit.h" />
+    <ClInclude Include="external\imgui\imstb_truetype.h" />
+    <ClInclude Include="sources\demo\ocean\wave\fast_fourier_transform.h" />
+    <ClInclude Include="sources\engine\model\gltf_common.h" />
+    <ClInclude Include="sources\engine\model\static_batch\static_batch_model.h" />
+    <ClInclude Include="sources\engine\model\static_batch\static_batch_resource.h" />
+    <ClInclude Include="sources\demo\cascaded_shadowmaps\cascaded_shadowmaps.h" />
+    <ClInclude Include="sources\demo\ocean\wave\wave_cascade.h" />
+    <ClInclude Include="sources\demo\ocean\wave\wave_generator.h" />
+    <ClInclude Include="sources\engine\scene\scene_manager.h" />
+    <ClInclude Include="sources\engine\scene\scene.h" />
+    <ClInclude Include="sources\engine\resource\resource_manager.h" />
+    <ClInclude Include="sources\engine\resource\shader_manager.h" />
+    <ClInclude Include="sources\engine\renderer\static_model_renderer\static_model_renderer.h" />
+    <ClInclude Include="sources\engine\system\camera\camera.h" />
+    <ClInclude Include="sources\engine\system\camera\camera_controller.h" />
+    <ClInclude Include="sources\engine\system\shape_renderer\shape_renderer.h" />
+    <ClInclude Include="sources\engine\system\gpu_timer\gpu_timer.h" />
+    <ClInclude Include="sources\engine\system\input\keyboard.h" />
+    <ClInclude Include="sources\engine\system\input\input.h" />
+    <ClInclude Include="sources\demo\posteffects\bloom\bloom.h" />
+    <ClInclude Include="external\imgui\imconfig.h" />
+    <ClInclude Include="sources\engine\core\framework.h" />
+    <ClInclude Include="sources\engine\core\high_resolution_timer.h" />
+    <ClInclude Include="sources\engine\resource\buffer\color_buffer.h" />
+    <ClInclude Include="sources\engine\resource\buffer\depth_buffer.h" />
+    <ClInclude Include="sources\engine\renderer\fullscreen_quad.h" />
+    <ClInclude Include="sources\engine\resource\buffer\framebuffer.h" />
+    <ClInclude Include="sources\engine\core\swap_chain.h" />
+    <ClInclude Include="sources\engine\core\graphics.h" />
+    <ClInclude Include="sources\engine\resource\buffer\constants_buffer.h" />
+    <ClInclude Include="sources\demo\environment_map\environment_map.h" />
+    <ClInclude Include="sources\engine\editor\imgui_renderer\imgui_renderer.h" />
+    <ClInclude Include="sources\engine\core\render_state.h" />
+    <ClInclude Include="sources\engine\resource\shader.h" />
+    <ClInclude Include="sources\engine\resource\texture.h" />
+    <ClInclude Include="sources\engine\math\transform.h" />
+    <ClInclude Include="sources\engine\system\input\mouse.h" />
+    <ClInclude Include="sources\demo\ocean\wave\wave_settings.h" />
+    <ClInclude Include="sources\demo\posteffects\tone_mapping\tone_mapping.h" />
+    <ClInclude Include="sources\demo\ocean\wave\wave_settings_gui.h" />
+    <ClInclude Include="sources\engine\system\utility\d3d11_helper.h" />
+    <ClInclude Include="sources\engine\system\utility\imgui_helper.h" />
+    <ClInclude Include="sources\engine\system\utility\misc.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".gitignore" />
+    <None Include="README.md" />
+    <None Include="sources\shader\gaussian_blur.hlsli" />
+    <None Include="sources\shader\atmosphere_common.hlsli" />
+    <None Include="sources\shader\compute_particle_common.hlsli" />
+    <None Include="sources\shader\environment_common.hlsli" />
+    <None Include="sources\shader\foliage_wind.hlsli" />
+    <None Include="sources\shader\material.hlsli" />
+    <None Include="sources\shader\ocean_caustics_functions.hlsli" />
+    <None Include="sources\shader\ocean_common.hlsli" />
+    <None Include="sources\shader\primitive_common.hlsli" />
+    <None Include="sources\shader\ripple_common.hlsli" />
+    <None Include="sources\shader\scene_common.hlsli" />
+    <None Include="sources\shader\shadow_common.hlsli" />
+    <None Include="sources\shader\shape_renderer.hlsli" />
+    <None Include="sources\shader\gbuffer.hlsli" />
+    <None Include="sources\shader\bloom.hlsli" />
+    <None Include="sources\shader\fullscreen_quad.hlsli" />
+    <None Include="sources\shader\gbuffer_functions.hlsli" />
+    <None Include="sources\shader\gltf_model_common.hlsli" />
+    <None Include="sources\shader\bidirectional_reflectance_distribution_function.hlsli" />
+    <None Include="sources\shader\image_based_lighting.hlsli" />
+    <None Include="sources\shader\gltf_model_skinned_batch.hlsli" />
+    <None Include="sources\shader\gltf_model_static_batch.hlsli" />
+    <None Include="sources\shader\cascaded_shadow.hlsli" />
+    <None Include="sources\shader\ocean_gbuffer.hlsli" />
+    <None Include="sources\shader\ocean.hlsli" />
+    <None Include="sources\shader\ocean_functions.hlsli" />
+    <None Include="sources\shader\perlin_worley_noise.hlsli" />
+    <None Include="sources\shader\shadow_functions.hlsli" />
+    <None Include="sources\shader\spectrum_functions.hlsli" />
+    <None Include="sources\shader\sky_box.hlsli" />
+    <None Include="sources\shader\ssr_upsample.hlsli" />
+    <None Include="sources\shader\temporal_common.hlsli" />
+    <None Include="sources\shader\tone_mapping_functions.hlsli" />
+    <None Include="sources\shader\utility.hlsli" />
+    <None Include="sources\shader\volumetric_cloud_common.hlsli" />
+    <None Include="THIRD_PARTY_NOTICES.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <FxCompile Include="sources\shader\cascaded_shadow_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_begin_frame_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_emit_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_end_frame_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_init_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_render_gs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Geometry</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Geometry</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_render_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_render_vs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\compute_particle_update_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\exponential_height_fog_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\fxaa_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_screen_space_reflection_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_screen_space_reflection_taa_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_wire_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ripple_derivative_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ripple_scroll_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ripple_spawn_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ripple_update_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\shape_renderer_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\shape_renderer_vs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\depth_composite_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\depth_of_field_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ground_truth_ambient_occlusion_blur_x_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ground_truth_ambient_occlusion_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\high_freq_worley_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\low_freq_perlin_worley_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_caustics_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_geometry_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_instance_vs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_lighting_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ground_truth_ambient_occlusion_blur_y_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\water_query_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">4.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">4.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\sky_box_gbuffer_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\bloom_final_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\deferred_geometry_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\deferred_lighting_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\gaussian_blur_downsampling_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\gaussian_blur_horizontal_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\gaussian_blur_upsampling_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\gaussian_blur_vertical_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\glow_extraction_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\fullscreen_quad_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\fullscreen_quad_vs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\cascaded_shadow_static_batch_vs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\cascaded_shadow_gs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Geometry</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Geometry</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\cascaded_shadow_skinned_batch_vs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\gltf_model_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\gltf_model_skinned_batch_vs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+      <ObjectFileOutput Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(ProjectDir)\resources\shaders\%(filename).cso</ObjectFileOutput>
+      <AssemblerOutputFile Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(ProjectDir)\assembler\%(filename).cod</AssemblerOutputFile>
+    </FxCompile>
+    <FxCompile Include="sources\shader\gltf_model_static_batch_vs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\conjugated_spectrum_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\fft_horizontal_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\fft_vertical_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\initial_spectrum_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\ocean_vs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\precompute_twiddle_factor_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\texture_merger_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\time_dependent_spectrum_cs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">5.0</ShaderModel>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Compute</ShaderType>
+      <ShaderModel Condition="'$(Configuration)|$(Platform)'=='Release|x64'">5.0</ShaderModel>
+    </FxCompile>
+    <FxCompile Include="sources\shader\sky_box_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\sky_box_vs.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Vertex</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Vertex</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\tone_mapping_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\volumetric_cloudscapes_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\volumetric_cloudspaces_taa_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+    <FxCompile Include="sources\shader\volumetric_cloudspaces_composite_ps.hlsl">
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Pixel</ShaderType>
+      <ShaderType Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Pixel</ShaderType>
+    </FxCompile>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{8a96085e-20f6-4ab1-a31c-ca42522c9e39}</ProjectGuid>
+    <RootNamespace>ocean_simulation</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>Default</ConformanceMode>
+      <AdditionalIncludeDirectories>.\external;.\sources;.\external\DirectXTex-main\DirectXTex;.\external\DirectXTK-main\Inc;.\external\imgui;.\external\tinygltf-release</AdditionalIncludeDirectories>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <PreprocessorDefinitions>NDEBUG;USE_IMGUI;TINYGLTF_NO_EXTERNAL_IMAGE;NOMINMAX;TINYGLTF_NO_STB_IMAGE;TINYGLTF_NO_STB_IMAGE_WRITE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalLibraryDirectories>.\external\DirectXTex-main\DirectXTex\Bin\Desktop_2022\x64\Debug;.\external\DirectXTK-main\Bin\Desktop_2022\x64\Debug</AdditionalLibraryDirectories>
+      <AdditionalDependencies>d3d11.lib;dxgi.lib;DirectXTK.lib;DirectXTex.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <FxCompile>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>$(ProjectDir)\resources\shaders\%(filename).cso</ObjectFileOutput>
+      <AssemblerOutput>AssemblyCode</AssemblerOutput>
+      <AssemblerOutputFile>$(ProjectDir)\assembler\%(filename).cod</AssemblerOutputFile>
+    </FxCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level4</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>Default</ConformanceMode>
+      <AdditionalIncludeDirectories>.\external;.\sources;.\external\DirectXTex-main\DirectXTex;.\external\DirectXTK-main\Inc;.\external\imgui;.\external\tinygltf-release</AdditionalIncludeDirectories>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <SupportJustMyCode>true</SupportJustMyCode>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <WholeProgramOptimization>false</WholeProgramOptimization>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <PreprocessorDefinitions>NDEBUG;USE_IMGUI;TINYGLTF_NO_EXTERNAL_IMAGE;NOMINMAX;TINYGLTF_NO_STB_IMAGE;TINYGLTF_NO_STB_IMAGE_WRITE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;dxgi.lib;DirectXTK.lib;DirectXTex.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>.\external\DirectXTex-main\DirectXTex\Bin\Desktop_2022\x64\Release;.\external\DirectXTK-main\Bin\Desktop_2022\x64\Release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+    <FxCompile>
+      <ShaderModel>5.0</ShaderModel>
+      <ObjectFileOutput>$(ProjectDir)\resources\shaders\%(filename).cso</ObjectFileOutput>
+    </FxCompile>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
