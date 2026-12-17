@@ -6,7 +6,7 @@ FFT による海面シミュレーションを中心に、海洋描画、ライ�
 
 ## ダウンロード
 
-- [実行ファイル（Starlight_Demo.zip）をダウンロード](https://github.com/AsainaHayu0814/ocean_simulation/releases/latest)
+- [実行ファイル（ocean_simulation_demo.zip）をダウンロード](https://github.com/AsainaHayu0814/ocean_simulation/releases/latest)
 
 ## デモ動画
 
@@ -184,16 +184,6 @@ Release ビルドでは無効になっているため、使用できません。
 - ImGui の操作中は、マウスによる視点操作が無効になります。
 - GPU Profiler タブから FPS や Frame Time などを確認できます。
 - 環境設定から風速を変更できます。風速に応じて海面の波の大きさが変化します。
-
-## 外部由来のシェーダーコード
-
-以下のシェーダーには、外部のコード・手法を参考または改変して使用している箇所があります。
-
-| ファイル | 出典 |
-|---|---|
-| `atmosphere_common.hlsli` | three.js `Sky.js`（MIT）、Preetham の大気モデル |
-| `volumetric_cloud_common.hlsli` | [Shadertoy（iq）](https://www.shadertoy.com/view/4sfgzs) |
-| `perlin_worley_noise.hlsli` | [Shadertoy](https://www.shadertoy.com/view/3dVXDc)、David Hoskins のハッシュ、iq のグラディエントノイズ、Andrew Schneider の Real-Time Volumetric Cloudscapes（GPU Pro 7） |
 
 ## ライセンス
 
